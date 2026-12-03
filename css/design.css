@@ -179,4 +179,111 @@ footer span {
 }
 
 
+form {
+  width: 300px;
+  margin: 0 auto; 
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  font-family: "Arial", sans-serif;
 
+}
+label {
+  display: block; 
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+input:focus
+{
+border-color: #0cd2f5;
+}
+
+.box{
+    padding-top: 10px;
+padding-right: 20px;
+padding-bottom: 10px;
+padding-left: 20px;
+}
+
+main{
+    max-width: 900px;
+    margin:0 auto;
+}
+
+body{
+    font-family: "rubik",Arial, Helvetica, sans-serif;
+    background-color: #141414;
+    color: #e5e5e5;
+    line-height: 1.6;
+    margin:0;
+}
+.contact-form{
+    max-width: 560px;
+    background-color: #000000;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin: 24px 0;
+}
+
+.contact-form label{
+    display: block;
+margin-top :16px; ;
+margin-bottom:6px;;
+font-weight: bold;
+
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+width: 100%;
+box-sizing: border-box;
+padding: 10px 12px;
+background-color: #141414;
+color: #e5e5e5;
+border: 1px solid #555555;
+border-radius: 6px;
+font-family: inherit;
+font-size: 16px;
+}
+.contact-form :focus,
+.contact-form :focus,
+.contact-form :focus{
+    border-color:#f5c518 ;
+
+    outline: none;
+}
+
+.contact-form .question{
+    margin-top: 16px;
+margin-bottom: 4px;
+font-weight: bold;
+}
+
+.contact-form .choise{
+    font-weight: normal;
+    margin-top: 6px;
+}
+
+.contact-form .chosie input{
+    width: auto;
+margin-left: 8px;
+accent-color: #f5c518;
+}
+
+.contact-form button { margin-top: 24px;
+padding: 12px 32px; background-color: #f5c518;
+color: #141414;
+border: none;
+border-radius: 8px;
+font-family: inherit;
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+}
+.contact-form button:hover { background-color: #ffd84d;
+}
